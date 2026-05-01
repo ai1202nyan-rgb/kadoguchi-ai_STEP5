@@ -4,15 +4,15 @@ const colors = ["lightblue", "lightgreen", "lightcoral"];
 let colorIndex = 0;
 
 // 要素の取得
-var input = document.getElementById('text-input');
-var showBtn = document.getElementById('show-btn');
-var colorBtn = document.getElementById('color-btn');
-var displayArea = document.getElementById('display-area');
-var tableBody = document.querySelector('#data-table tbody');
+const input = document.getElementById('input');
+const showBtn = document.getElementById('showbtn');
+const colorBtn = document.getElementById('colorbtn');
+const displayArea = document.getElementById('displayarea');
+const tableBody = document.querySelector('#data-table tbody');
 
 // --- 設問1&3&4&5&6 表示ボタンの動作) ---
 showBtn.addEventListener('click', function(){
-    var text = input.value;
+    const val = input.value;
 
     // 設問1-b: 空チェック
     if (val === "") {
@@ -31,7 +31,7 @@ showBtn.addEventListener('click', function(){
 });
 
 // --- 設問2: 背景色の変更 ---
-colorBtn.addEventListener('click', () => {
+colorbtn.addEventListener('click', () => {
     document.body.style.backgroundColor = colors[colorIndex];
     colorIndex = (colorIndex + 1) % colors.length; // 0, 1, 2 を循環
 });
